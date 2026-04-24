@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veldt Management Onboarding</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #050505; color: #ffffff; font-family: 'Inter', sans-serif; }
+        .glass-card { background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); }
+        .gradient-text { background: linear-gradient(90deg, #fff, #888); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .package-card:hover { border-color: #3b82f6; transition: 0.3s; }
+    </style>
+</head>
+<body class="p-6 md:p-12">
+
+    <div class="max-w-2xl mx-auto text-center mb-12">
+        <h1 class="text-4xl font-bold mb-4 gradient-text">Veldt Management</h1>
+        <p class="text-gray-400">Select your partnership level and complete the onboarding below.</p>
+    </div>
+
+    <div class="max-w-4xl mx-auto grid md:grid-cols-3 gap-6 mb-12">
+        <div class="glass-card p-6 rounded-2xl package-card">
+            <h3 class="text-xl font-bold mb-2">The System</h3>
+            <p class="text-sm text-gray-400 mb-4">Full access to our proprietary direct-sales blueprints and tools.</p>
+            <div class="text-2xl font-bold">$499 <span class="text-sm font-normal text-gray-500">one-time</span></div>
+        </div>
+        <div class="glass-card p-6 rounded-2xl border-blue-500 border-2 bg-blue-500/5">
+            <h3 class="text-xl font-bold mb-2">Advisory</h3>
+            <p class="text-sm text-gray-400 mb-4">The System + Weekly strategy audits and 24/7 Telegram support.</p>
+            <div class="text-2xl font-bold">$299 <span class="text-sm font-normal text-gray-500">/mo</span></div>
+        </div>
+        <div class="glass-card p-6 rounded-2xl package-card">
+            <h3 class="text-xl font-bold mb-2">Full Agency</h3>
+            <p class="text-sm text-gray-400 mb-4">Total management. We handle traffic, chatting, and strategy.</p>
+            <div class="text-2xl font-bold text-blue-400">35% Revenue</div>
+        </div>
+    </div>
+
+    <div class="max-w-2xl mx-auto glass-card p-8 rounded-3xl">
+        <form action="https://formsubmit.co/veldtmgmt@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="New Veldt Application!">
+            <input type="hidden" name="_next" value="https://veldt-management.vercel.app/success">
+            <input type="hidden" name="_template" value="table">
+
+            <div class="space-y-6">
+                <div>
+                    <label class="block text-sm font-medium text-gray-400 mb-2">Full Name</label>
+                    <input type="text" name="name" required class="w-full bg-white/5 border border-white/10 rounded-xl p-3 focus:outline-none focus:border-blue-500">
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-400 mb-2">Telegram / Social Handle</label>
+                    <input type="text" name="handle" required class="w-full bg-white/5 border border-white/10 rounded-xl p-3 focus:outline-none focus:border-blue-500">
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-400 mb-2">Desired Package</label>
+                    <select name="package" class="w-full bg-black border border-white/10 rounded-xl p-3 focus:outline-none focus:border-blue-500">
+                        <option value="The System">The System (Flat Fee)</option>
+                        <option value="Advisory">Advisory (Retainer)</option>
+                        <option value="Full Agency">Full Agency (35% Revenue)</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-400 mb-2">Current Monthly Revenue</label>
+                    <input type="text" name="revenue" placeholder="e.g. $2,000" class="w-full bg-white/5 border border-white/10 rounded-xl p-3 focus:outline-none focus:border-blue-500">
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-400 mb-2">What is your biggest bottleneck right now?</label>
+                    <textarea name="bottleneck" rows="3" class="w-full bg-white/5 border border-white/10 rounded-xl p-3 focus:outline-none focus:border-blue-500"></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-white text-black font-bold py-4 rounded-xl hover:bg-gray-200 transition duration-300">
+                    Apply to Join Veldt
+                </button>
+            </div>
+        </form>
+    </div>
+
+    <div class="text-center mt-12 text-gray-600 text-sm">
+        &copy; 2026 Veldt Management Group. Confidentiality Guaranteed.
+    </div>
+
+</body>
+</html>
